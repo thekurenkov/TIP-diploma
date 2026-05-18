@@ -1,0 +1,21 @@
+﻿{
+  "generated_from": "articles DB snapshot 2026-03-25",
+  "notes": "Оверрайды на основе фактических значений processed_data",
+  "apt_aliases": {
+    "Kimsuky": [
+      "kimsuky group"
+    ],
+    "Lazarus Group": [
+      "lazarus group"
+    ]
+  },
+  "apt_blocklist": [
+    "apt name",
+    "ransomhub"
+  ],
+  "domain_blocklist": [
+    "example.com"
+  ],
+  "email_local_blocklist": [],
+  "email_blocklist": []
+}
